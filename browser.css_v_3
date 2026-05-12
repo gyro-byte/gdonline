@@ -1,0 +1,248 @@
+<html><head>
+	<title>Geometry Dash Browser!</title>
+	<meta charset="utf-8">
+	<link href="css/browser.css_v_3" type="text/css" rel="stylesheet">
+    <script type="text/javascript" async="" src="js/analytics.js"></script><script type="text/javascript" async="" src="js/js_id_g_jrgbzwqkv5_cx_c_gtm_4e6581"></script><script type="text/javascript" async="" src="js/js_id_g_3ehjw0bl52_cx_c_gtm_4e6581"></script><script async="" src="js/js_id_ua_135255146_3"></script>
+	<link rel="icon" href="../assets/coin.png">
+	<meta id="meta-title" property="og:title" content="Geometry Dash Browser!">
+	<meta id="meta-desc" property="og:description" content="Browse all of Geometry Dash's online features, right from this website! Levels, profiles, leaderboards, comments, and more!">
+	<meta id="meta-image" name="og:image" content="https://gdbrowser.com/assets/coin.png" itemprop="image">
+	<meta name="twitter:card" content="summary">
+</head>
+
+<body class="levelBG" onbeforeunload="saveUrl()">
+
+<div id="everything">
+
+	<div class="popup" id="credits">
+	<div id="credits1" class="subCredits" style="display: none;">
+			<img class="gdButton" src="image/arrow_left.png" style="display: none; position: absolute; top: 45%; right: 75%; width: 4.5%" tabindex="0" onclick="page -= 1; loadCredits()">
+			<div class="brownBox center supercenter" style="width: 80vh; height: 43%; padding-top: 1.5%; padding-bottom: 3.5%;">
+				<h1>Programming/Website</h1>
+				<h2 style="margin-bottom: 1.5%; margin-top: 1.5%" class="gdButton biggerShadow"><a href="https://gdbrowser.com/u/Colon" title="Colon">Colon</a></h2>
+				
+				<div class="creditsIcon" ign="Colon"></div>
+
+				<a target="_blank" href="https://youtube.com/channel/UCFDsxSlQXpLLpVScy2NmbcQ" title="YouTube"><img src="image/youtube.png" width="11%" class="gdButton"></a>
+				<a target="_blank" href="https://twitter.com/TheRealGDColon" title="Twitter"><img src="image/twitter.png" width="11%" class="sideSpace gdButton"></a>
+				<a target="_blank" href="https://github.com/GDColon" title="GitHub"><img src="image/github.png" width="11%" class="sideSpace gdButton"></a>
+				<br>
+			</div>
+			<img class="gdButton" src="image/arrow_right.png" style="position: absolute; top: 45%; left: 75%; width: 4.5%" tabindex="0" onclick="page += 1; loadCredits()">
+			</div><div id="credits2" class="subCredits" style="display: none;">
+			<img class="gdButton" src="image/arrow_left.png" style="position: absolute; top: 45%; right: 75%; width: 4.5%" tabindex="0" onclick="page -= 1; loadCredits()">
+			<div class="brownBox center supercenter" style="width: 80vh; height: 43%; padding-top: 1.5%; padding-bottom: 3.5%;">
+				<h1>Reverse Engineering</h1>
+				<h2 style="margin-bottom: 1.5%; margin-top: 1.5%" class="gdButton biggerShadow"><a href="https://gdbrowser.com/u/Cvolton" title="Cvolton">Cvolton</a></h2>
+				
+				<div class="creditsIcon" ign="Cvolton"></div>
+
+				<a target="_blank" href="https://www.youtube.com/c/cvolton" title="YouTube"><img src="image/youtube.png" width="11%" class="gdButton"></a>
+				<a target="_blank" href="https://twitter.com/Misabr0penguin" title="Twitter"><img src="image/twitter.png" width="11%" class="sideSpace gdButton"></a>
+				<a target="_blank" href="https://github.com/cvolton" title="GitHub"><img src="image/github.png" width="11%" class="sideSpace gdButton"></a>
+				<br>
+			</div>
+			<img class="gdButton" src="image/arrow_right.png" style="position: absolute; top: 45%; left: 75%; width: 4.5%" tabindex="0" onclick="page += 1; loadCredits()">
+			</div><div id="credits3" class="subCredits" style="display: none;">
+			<img class="gdButton" src="image/arrow_left.png" style="position: absolute; top: 45%; right: 75%; width: 4.5%" tabindex="0" onclick="page -= 1; loadCredits()">
+			<div class="brownBox center supercenter" style="width: 80vh; height: 43%; padding-top: 1.5%; padding-bottom: 3.5%;">
+				<h1>Reverse Engineering</h1>
+				<h2 style="margin-bottom: 1.5%; margin-top: 1.5%" class="gdButton biggerShadow"><a href="https://gdbrowser.com/u/TheWylieMaster" title="Wylie">Wylie</a></h2>
+				
+				<div class="creditsIcon" ign="TheWylieMaster"></div>
+
+				<a target="_blank" href="https://youtube.com/c/TheWylieMaster" title="YouTube"><img src="image/youtube.png" width="11%" class="gdButton"></a>
+				<a target="_blank" href="https://twitter.com/thewyliemaster" title="Twitter"><img src="image/twitter.png" width="11%" class="sideSpace gdButton"></a>
+				<a target="_blank" href="https://github.com/Wyliemaster" title="GitHub"><img src="image/github.png" width="11%" class="sideSpace gdButton"></a>
+				<br>
+			</div>
+			<img class="gdButton" src="image/arrow_right.png" style="position: absolute; top: 45%; left: 75%; width: 4.5%" tabindex="0" onclick="page += 1; loadCredits()">
+			</div><div id="credits4" class="subCredits" style="display: none;">
+			<img class="gdButton" src="image/arrow_left.png" style="position: absolute; top: 45%; right: 75%; width: 4.5%" tabindex="0" onclick="page -= 1; loadCredits()">
+			<div class="brownBox center supercenter" style="width: 80vh; height: 43%; padding-top: 1.5%; padding-bottom: 3.5%;">
+				<h1>Level Thumbnails</h1>
+				<h2 style="margin-bottom: 1.5%; margin-top: 1.5%" class="gdButton biggerShadow"><a href="https://gdbrowser.com/u/cddisccasegd" title="cdc">cdc</a></h2>
+				
+				<div class="creditsIcon" ign="cddisccasegd"></div>
+
+				<a target="_blank" href="https://www.youtube.com/channel/UC0V5VtzVIaX4NDnbNfOcHzw" title="YouTube"><img src="image/youtube.png" width="11%" class="gdButton"></a>
+				<a target="_blank" href="https://github.com/cdc-sys" title="Twitter"><img src="image/github.png" width="11%" class="sideSpace gdButton"></a>
+				<a target="_blank" href="https://discord.gg/GuagJDsqds" title="GitHub"><img src="image/discord.png" width="11%" class="sideSpace gdButton"></a>
+				<br>
+			</div>
+			<img class="gdButton" src="image/arrow_right.png" style="position: absolute; top: 45%; left: 75%; width: 4.5%" tabindex="0" onclick="page += 1; loadCredits()">
+			</div><div id="credits5" class="subCredits" style="display: none;">
+			<img class="gdButton" src="image/arrow_left.png" style="position: absolute; top: 45%; right: 75%; width: 4.5%" tabindex="0" onclick="page -= 1; loadCredits()">
+			<div class="brownBox center supercenter" style="width: 80vh; height: 43%; padding-top: 1.5%; padding-bottom: 3.5%;">
+				<h1>Accurate Leaderboard</h1>
+				<h2 style="margin-bottom: 1.5%; margin-top: 1.5%" class="gdButton biggerShadow"><a href="https://gdbrowser.com/u/XShadowWizardX" title="XShadowWizardX">XShadowWizardX</a></h2>
+				
+				<div class="creditsIcon" ign="XShadowWizardX"></div>
+
+				<a target="_blank" href="https://www.youtube.com/channel/UCaf3-yyZDsAwh1IlYte5VtA" title="YouTube"><img src="image/youtube.png" width="11%" class="gdButton"></a>
+				<a target="_blank" href="https://twitter.com/XShadowWizardX" title="Twitter"><img src="image/twitter.png" width="11%" class="sideSpace gdButton"></a>
+				<a target="_blank" href="https://docs.google.com/spreadsheets/d/10lbPnDYJXhbtlA0ls0cGjjX_osFSG559IDrTbhgPHvc" title="GitHub"><img src="image/ulbutton.png" width="11%" class="sideSpace gdButton"></a>
+				<br>
+			</div>
+			<img class="gdButton" src="image/arrow_right.png" style="position: absolute; top: 45%; left: 75%; width: 4.5%" tabindex="0" onclick="page += 1; loadCredits()">
+			</div><div id="credits6" class="subCredits" style="display: none;">
+			<img class="gdButton" src="image/arrow_left.png" style="position: absolute; top: 45%; right: 75%; width: 4.5%" tabindex="0" onclick="page -= 1; loadCredits()">
+			<div class="brownBox center supercenter" style="width: 80vh; height: 43%; padding-top: 1.5%; padding-bottom: 3.5%;">
+				<h1>Demon List</h1>
+				<h2 style="margin-bottom: 1.5%; margin-top: 1.5%" class="gdButton biggerShadow"><a href="https://gdbrowser.com/u/stardust1971" title="stadust">stadust</a></h2>
+				
+				<div class="creditsIcon" ign="stardust1971"></div>
+
+				<a target="_blank" href="https://youtube.com/user/stardust19710" title="YouTube"><img src="image/youtube.png" width="11%" class="gdButton"></a>
+				<a target="_blank" href="https://twitter.com/stadust1971" title="Twitter"><img src="image/twitter.png" width="11%" class="sideSpace gdButton"></a>
+				<a target="_blank" href="https://pointercrate.com" title="GitHub"><img src="image/demonbutton.png" width="11%" class="sideSpace gdButton"></a>
+				<br>
+			</div>
+			<img class="gdButton" src="image/arrow_right.png" style="position: absolute; top: 45%; left: 75%; width: 4.5%" tabindex="0" onclick="page += 1; loadCredits()">
+			</div><div id="credits7" class="subCredits" style="display: none;">
+			<img class="gdButton" src="image/arrow_left.png" style="position: absolute; top: 45%; right: 75%; width: 4.5%" tabindex="0" onclick="page -= 1; loadCredits()">
+			<div class="brownBox center supercenter" style="width: 80vh; height: 43%; padding-top: 1.5%; padding-bottom: 3.5%;">
+				<h1>API Help</h1>
+				<h2 style="margin-bottom: 1.5%; margin-top: 1.5%" class="gdButton biggerShadow"><a href="https://gdbrowser.com/u/SMJSGaming" title="SMJS">SMJS</a></h2>
+				
+				<div class="creditsIcon" ign="SMJSGaming"></div>
+
+				<a target="_blank" href="https://youtube.com/channel/UCwEsWDs9kGN2vvoiNTJKdaQ" title="YouTube"><img src="image/youtube.png" width="11%" class="gdButton"></a>
+				<a target="_blank" href="https://twitter.com/SMJS90708001" title="Twitter"><img src="image/twitter.png" width="11%" class="sideSpace gdButton"></a>
+				<a target="_blank" href="https://github.com/SMJSGaming" title="GitHub"><img src="image/github.png" width="11%" class="sideSpace gdButton"></a>
+				<br>
+			</div>
+			<img class="gdButton" src="image/arrow_right.png" style="position: absolute; top: 45%; left: 75%; width: 4.5%" tabindex="0" onclick="page += 1; loadCredits()">
+			</div><div id="credits8" class="subCredits" style="display: none;">
+			<img class="gdButton" src="image/arrow_left.png" style="position: absolute; top: 45%; right: 75%; width: 4.5%" tabindex="0" onclick="page -= 1; loadCredits()">
+			<div class="brownBox center supercenter" style="width: 80vh; height: 43%; padding-top: 1.5%; padding-bottom: 3.5%;">
+				<h1>Everything Else</h1>
+				<h2 style="margin-bottom: 1.5%; margin-top: 1.5%" class="gdButton biggerShadow"><a href="https://gdbrowser.com/u/RobTop" title="RobTop">RobTop</a></h2>
+				
+				<div class="creditsIcon" ign="RobTop"></div>
+
+				<a target="_blank" href="https://youtube.com/channel/UCz_yk8mDSAnxJq0ar66L4sw" title="YouTube"><img src="image/youtube.png" width="11%" class="gdButton"></a>
+				<a target="_blank" href="https://twitter.com/RobTopGames" title="Twitter"><img src="image/twitter.png" width="11%" class="sideSpace gdButton"></a>
+				<a target="_blank" href="https://twitch.tv/RobTopGames" title="GitHub"><img src="image/twitch.png" width="11%" class="sideSpace gdButton"></a>
+				<br>
+			</div>
+			<img class="gdButton" src="image/arrow_right.png" style="position: absolute; top: 45%; left: 75%; width: 4.5%" tabindex="0" onclick="page += 1; loadCredits()">
+			</div><div id="credits9" class="subCredits" style="display: none;">
+			<div id="specialthanks" class="brownBox center supercenter" style="width: 80vh; height: 55%; padding-top: 1.5%; padding-bottom: 3.5%;">
+				<h1>Special Thanks!</h1><br>
+			<div class="specialThanks">
+		<h2 class="gdButton smaller"><a href="https://gdbrowser.com/u/Alex1304" title="Alex1304">Alex1304</a></h2>
+		</div><div class="specialThanks">
+		<h2 class="gdButton smaller"><a href="https://gdbrowser.com/u/Alten" title="Alten">Alten</a></h2>
+		</div><div class="specialThanks">
+		<h2 class="gdButton smaller"><a href="https://gdbrowser.com/u/AlFas" title="AlFas">AlFas</a></h2>
+		</div><div class="specialThanks">
+		<h2 class="gdButton smaller"><a href="https://gdbrowser.com/u/FigmentBoy" title="Figment">Figment</a></h2>
+		</div><div class="specialThanks">
+		<h2 class="gdButton smaller"><a href="https://gdbrowser.com/u/Qufy" title="Qufy">Qufy</a></h2>
+		</div><div class="specialThanks">
+		<h2 class="gdButton smaller"><a href="https://gdbrowser.com/u/Ucrash" title="Ucrash">Ucrash</a></h2>
+		</div><div class="specialThanks">
+		<h2 class="gdButton smaller"><a href="https://gdbrowser.com/u/ViPriN" title="ViPriN">ViPriN</a></h2>
+		</div><div class="specialThanks">
+		<h2 class="gdButton smaller"><a href="https://gdbrowser.com/u/mat4" title="matcool">matcool</a></h2>
+		</div><div class="specialThanks">
+		<h2 class="gdButton smaller"><a href="https://gdbrowser.com/u/qjivxn" title="zmx">zmx</a></h2>
+		</div></div>
+			<img class="gdButton" src="image/arrow_left.png" style="position: absolute; top: 45%; right: 75%; width: 4.5%" tabindex="0" onclick="page -= 1; loadCredits()">
+		</div><div id="closeCredits" class="center supercenter" style="z-index: 10; width: 80vh; height: 43%%; pointer-events: none;">
+	<img class="closeWindow gdButton" src="image/close.png" width="14%" style="position: absolute; top: -24%; left: -7vh; pointer-events: all;" tabindex="0" onclick="$('#credits').hide(); page = 1;" title="Close"></div></div>
+
+	<div style="position:absolute; bottom: 0%; left: 0%; width: 100%; pointer-events: none">
+		<img class="cornerPiece" src="image/corner.png" width="7%;">
+	</div>
+
+	<div style="position:absolute; top: 0%; left: 0%; width: 100%; pointer-events: none">
+		<img class="cornerPiece" src="image/corner.png" width="7%;" style="transform: scaleY(-1)">
+	</div>
+
+	<div style="position:absolute; top: 1.7%; right: 2%; text-align: right; width: 10%;">
+		<img id="creditsButton" class="gdButton" src="image/credits.png" width="60%" onclick="loadCredits()" tabindex="0">
+	</div>
+<!-- 
+	<div class="menu-achievements" style="position:absolute; top: 5.5%; left: 3%; width: 12%;">
+		<a href="../achievements"><img class="gdButton" src="../assets/achievements.png" width="40%"></a>
+	</div> -->
+
+	<div class="changeDaWorld" style="position:absolute; top: -1.7%; left: 11%; text-align: left; width: 10%;">
+		<a href="../messages"><img class="iconRope" src="image/messagerope.png" width="40%"></a>
+	</div>
+
+	<div style="position:absolute; top: -1.5%; right: 10%; text-align: right; width: 10%;">
+		<a href="../iconkit"><img class="iconRope" src="image/iconrope.png" width="40%"></a>
+	</div>
+	
+	<!-- <div id="dl" style="position:absolute; top: 20.5%; right: 0.5%; text-align: center; width: 17%">
+		<h1 class="smaller" style="margin-bottom: 1%">Note</h1>
+		<p style="font-size: 2.2vh; margin-top: 1.2%">i love gd cologne</p>
+	</div> -->
+	
+	<div class="supercenter center" id="menuButtons" style="bottom: 5%;">
+			<table>
+					<tbody><tr class="menuButtonList">
+						<td><a tabindex="1" href="./search/*?type=saved"><img class="menubutton menu-saved" src="image/category_saved.png_v_1" title="Saved Levels"></a></td>
+						<td><a tabindex="1" href="./daily"><img class="menubutton menu-daily" src="image/category_daily.png_v_1" title="Daily Level"></a></td>
+						<td><a tabindex="1" href="./weekly"><img class="menubutton menu-weekly" src="image/category_weekly.png_v_1" title="Weekly Demon"></a></td>
+						<td><a tabindex="1" href="./event"><img class="menubutton menu-event" src="image/category_event.png_v_1" title="Event Level"></a></td>
+						<td><a tabindex="1" href="./leaderboard"><img class="menubutton menu-leaderboard" src="image/category_scores.png_v_1" title="Scores"></a></td>
+						<!-- <img src="./assets/exclamation.png" style="position: absolute; height: 18%; left: 3.5%; bottom: 23%; pointer-events: none; z-index: 50;"> -->
+					</tr>
+					<tr class="menuButtonList">
+						<td><a tabindex="1" href="./search/*?type=featured"><img class="menubutton menu-featured" src="image/category_featured.png_v_1" title="Featured"></a></td>
+						<td><a tabindex="1" href="./gauntlets"><img class="menubutton menu-gauntlets" src="image/category_gauntlets.png_v_1" title="Gauntlets"></a></td>
+						<td><a tabindex="1" href="./lists/*?type=featured"><img class="menubutton menu-lists" src="image/category_lists.png_v_1" title="Lists"></a></td>
+						<td><a tabindex="1" href="./mappacks"><img class="menubutton menu-mappacks" src="image/category_packs.png_v_1" title="Map Packs"></a></td>
+						<td><a tabindex="1" href="./search"><img class="menubutton menu-search" src="image/category_search.png_v_1" title="Search"></a></td>
+					</tr>
+			</tbody></table>
+
+			<p style="margin-bottom: 2%; margin-top: 2%">Website created by <a class="menuLink" href="https://twitter.com/TheRealGDColon" title="Colon">Colon</a> :<br>Pretty much everything other than that belongs to <a class="menuLink" href="http://robtopgames.com" title="RobTop Games">RobTop Games</a>.</p>
+			<p style="margin-top: 0%">
+				<a class="menuLink" href="https://gdcolon.com" title="API">More Projects</a>
+				&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+				<a class="menuLink" href="https://store.steampowered.com/app/322170/Geometry_Dash/" title="Buy Geometry Dash!">Buy Geometry Dash!</a></p>
+	</div>
+
+	<div style="position:absolute; bottom: 17%; right: 7%; width: 9%; text-align: right; pointer-events: none">
+		<img src="image/privateservers.png" width="85%;&quot;">
+	</div>
+
+	<div style="position:absolute; bottom: 2.5%; right: 1.5%; text-align: right; width: 18%;">
+		<a href="../gdps" title="GD Private Servers"><img class="gdButton" src="image/basement.png" width="40%"></a>
+	</div>
+
+
+	<div class="center" width="100%" style="margin-top: 2%">
+		<img src="image/gdlogo.png" height="11.5%"><br>
+		<img id="browserlogo" src="image/browser.png" height="7%" style="margin: 0.5% 0% 0% 30%; filter: hue-rotate(131deg) saturate(111%);">
+	</div>
+
+	<div id="noDaily" style="display: none;">
+		<div class="copied center noClick" style="position:absolute; top: 29%; left: 50%; transform: translate(-50%,-50%); width: 90vh; background-color: rgba(0, 0, 0, 0.7);">
+			<h1 class="smaller noSelect">No active <span id="noLevel">daily</span> level!</h1>
+		</div>
+	</div>
+
+</div>
+
+<script defer="" src="js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;96784c950e9b40cb8b486dd06aaa549f&quot;,&quot;r&quot;:1,&quot;server_timing&quot;:{&quot;name&quot;:{&quot;cfCacheStatus&quot;:true,&quot;cfEdge&quot;:true,&quot;cfExtPri&quot;:true,&quot;cfL4&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfSpeedBrain&quot;:true},&quot;location_startswith&quot;:null}}" crossorigin="anonymous"></script>
+
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="js/pixi.js"></script>
+<script type="text/javascript" src="js/icon.js_v_2"></script>
+<script type="text/javascript" src="js/global.js_v_2"></script>
+	<div data-nosnippet="" id="tooSmall" class="brownbox center supercenter" style="display: none; width: 80%">
+	<h1>Yikes!</h1>
+	<p>Your <cg>screen</cg> isn't <ca>wide</ca> enough to <cy>display</cy> this <cg>page</cg>.<br>
+	Please <cy>rotate</cy> your <cg>device</cg> <ca>horizontally</ca> or <cy>resize</cy> your <cg>window</cg> to be <ca>longer</ca>.
+	</p>
+	<p style="font-size: 1.8vh">Did I color too many words? I think I colored too many words.</p>
+	</div>
+
+
+<script src="js/inline_scripts.js"></script></body></html>
